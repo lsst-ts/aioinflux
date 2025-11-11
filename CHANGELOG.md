@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.9.1] - 2025-11-10
+
+### Changed
+- Replaced used of deprecated `np.float` with `float` (78e666a)
+
 ## [0.9.0] - 2019-07-11
 
 ### Added
